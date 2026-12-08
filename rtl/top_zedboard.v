@@ -36,13 +36,7 @@ module top_zedboard(
         .ready(1'b1), // Always ready to output
         .done(done),
         .result(result),
-        
-        .BRAM_IF1_ADDR(BRAM_IF1_ADDR), .BRAM_IF2_ADDR(BRAM_IF2_ADDR),
-        .BRAM_W1_ADDR(BRAM_W1_ADDR), .BRAM_W2_ADDR(BRAM_W2_ADDR), .BRAM_W3_ADDR(BRAM_W3_ADDR), .BRAM_W4_ADDR(BRAM_W4_ADDR), .BRAM_W5_ADDR(BRAM_W5_ADDR),
-        
-        .BRAM_IF1_WE(BRAM_IF1_WE), .BRAM_IF2_WE(BRAM_IF2_WE),
-        .BRAM_W1_WE(BRAM_W1_WE), .BRAM_W2_WE(BRAM_W2_WE), .BRAM_W3_WE(BRAM_W3_WE), .BRAM_W4_WE(BRAM_W4_WE), .BRAM_W5_WE(BRAM_W5_WE),
-        
+         
         .BRAM_IF1_EN(BRAM_IF1_EN), .BRAM_IF2_EN(BRAM_IF2_EN),
         .BRAM_W1_EN(BRAM_W1_EN), .BRAM_W2_EN(BRAM_W2_EN), .BRAM_W3_EN(BRAM_W3_EN), .BRAM_W4_EN(BRAM_W4_EN), .BRAM_W5_EN(BRAM_W5_EN),
         
